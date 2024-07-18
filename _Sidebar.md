@@ -21,13 +21,13 @@
 
 [2.1 Software Installation](https://github.com/DecisionNerd/iot-toolkit/wiki/IOT.101.2.1)
 
-[2.2 Sources](https://github.com/DecisionNerd/iot-toolkit/wiki/IOT.101.2.2)
+[2.2 Map Layers](https://github.com/DecisionNerd/iot-toolkit/wiki/IOT.101.2.2)
 
-[2.3 Basic Analysis](https://github.com/DecisionNerd/iot-toolkit/wiki/IOT.101.2.3)
+[2.3 Data Management](https://github.com/DecisionNerd/iot-toolkit/wiki/IOT.101.2.3)
 
-[2.4 Practical Ex 1](https://github.com/DecisionNerd/iot-toolkit/wiki/IOT.101.2.4)
+[2.4 Basic Analysis](https://github.com/DecisionNerd/iot-toolkit/wiki/IOT.101.2.4)
 
-[2.5 Practical Ex 2](https://github.com/DecisionNerd/iot-toolkit/wiki/IOT.101.2.5)
+[2.5 Practical Ex 3](https://github.com/DecisionNerd/iot-toolkit/wiki/IOT.101.2.5)
 
 [2.6 Present Results](https://github.com/DecisionNerd/iot-toolkit/wiki/IOT.101.2.6)
 
@@ -39,8 +39,8 @@
 
 [3.3 Basic Operations](https://github.com/DecisionNerd/iot-toolkit/wiki/IOT.101.3.3)
 
-[3.4 Practical Ex 1](https://github.com/DecisionNerd/iot-toolkit/wiki/IOT.101.3.4)
+[3.4 Practical Ex 4](https://github.com/DecisionNerd/iot-toolkit/wiki/IOT.101.3.4)
 
-[3.5 Practical Ex 2](https://github.com/DecisionNerd/iot-toolkit/wiki/IOT.101.3.5)
+[3.5 Practical Ex 5](https://github.com/DecisionNerd/iot-toolkit/wiki/IOT.101.3.5)
 
 [3.6 Present Results](https://github.com/DecisionNerd/iot-toolkit/wiki/IOT.101.3.6)
