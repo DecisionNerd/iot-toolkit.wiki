@@ -10,6 +10,20 @@
 
 [Module 3: Kismet](IOT101.3.0)
 
+## IOT 102
+
+[Module 1: A Series of Tubes](IOT102.1.0)
+
+[Module 2: Network hardware](IOT102.2.0)
+
+[Module 3: WiFi](IOT102.3.0)
+
+[Module 4: Security Familiarity](IOT102.4.0)
+
+[Module 5: Networked Lab](IOT102.5.0)
+
+[Module 6: WiFi Lab](IOT102.6.0)
+
 ## IOT 110 - Intro to Home Automation
 
 [Course Design Doc](IOT110.X)
