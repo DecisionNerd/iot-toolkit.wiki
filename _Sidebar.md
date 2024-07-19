@@ -4,7 +4,7 @@
 
 ## IOT 101 - Intro to IOT Tools
 
-[Module 1: Wireshark](/IOT101.1.0)
+[Module 1: Wireshark](IOT101.1.0)
 
 [Module 2: QGIS]()
 
