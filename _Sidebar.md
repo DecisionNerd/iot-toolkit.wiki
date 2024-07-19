@@ -10,7 +10,7 @@
 
 [Module 3: Kismet](IOT101.3.0)
 
-## IOT 102
+## IOT 102 - [Practical Networking for IOT](IOT102.0)
 
 [Module 1: A Series of Tubes](IOT102.1.0)
 
